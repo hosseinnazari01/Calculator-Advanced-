@@ -79,7 +79,7 @@ This project was created for learning and practicing Python programming fundamen
 
 
 
-🧮 #ماشین حساب پیشرفته با پایتون (Advanced Python Calculator)
+🧮 ماشین حساب پیشرفته با پایتون (Advanced Python Calculator)
 
 
 📌 درباره پروژه (About The Project)
